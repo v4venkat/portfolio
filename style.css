@@ -1,0 +1,221 @@
+:root {
+  --main-bg: linear-gradient(135deg, #e0e7ef 0%, #c9e3fa 100%);
+  --primary: #1c2541;
+  --accent: #3aafa9;
+  --text: #222;
+  --card-bg: rgba(255,255,255,0.85);
+  --border-radius: 14px;
+  --shadow: 0 4px 24px rgba(44,62,80,0.07);
+  --ai-theme: url('https://www.transparenttextures.com/patterns/cubes.png');
+}
+
+body {
+  background: var(--main-bg), var(--ai-theme);
+  background-blend-mode: overlay;
+  color: var(--text);
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.banner {
+  width: 100%;
+  overflow: hidden;
+  background: #e0e7ef;
+}
+.banner-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+header {
+  background: transparent;
+  color: #fff;
+  padding: 0 0 0.5rem 0;
+  box-shadow: none;
+}
+
+.header-flex {
+  display: flex;
+  align-items: flex-end;
+  gap: 2rem;
+  padding-top: 0;
+}
+
+.profile-photo {
+  flex: 0 0 120px;
+  margin-top: -60px;
+  margin-left: 1rem;
+  z-index: 2;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  background: #fff;
+  box-shadow: 0 0 16px rgba(44,62,80,0.15);
+}
+
+.header-info {
+  flex: 1 1 auto;
+}
+
+header h1 {
+  margin-bottom: 0.2em;
+  color: var(--primary);
+  font-size: 2.5rem;
+}
+
+header p {
+  margin-top: 0.2rem;
+  color: #28496d;
+  font-weight: 500;
+}
+
+nav {
+  margin-top: 1em;
+}
+
+nav a {
+  color: var(--primary);
+  text-decoration: none;
+  margin: 0 1em;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.container {
+  max-width: 880px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background: none;
+  border-radius: var(--border-radius);
+  box-shadow: none;
+}
+
+.glass-bg {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 1.8rem 2.2rem;
+  margin-bottom: 2.2rem;
+  backdrop-filter: blur(4px);
+  border: 1.5px solid #e3eaf7;
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--primary);
+  border-bottom: 1px solid #dbeafe;
+  padding-bottom: 0.3em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.skills-list, .contact-list, section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5em 0 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85em 1.5em;
+}
+
+.skills-list li, .contact-list li, section ul li {
+  padding: 0.2em 0;
+  background: #e3f6ff;
+  border-radius: 6px;
+  padding: 0.3em 0.9em;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.job {
+  margin-bottom: 1.6em;
+}
+
+.job h3 {
+  margin-bottom: 0.2em;
+  color: var(--accent);
+}
+
+.job .title {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.job .date {
+  font-weight: normal;
+  color: #888;
+  font-size: 0.98em;
+  margin-left: 0.5em;
+}
+
+.job .location {
+  color: #444;
+  font-size: 0.95em;
+  margin-bottom: 0.5em;
+}
+
+footer {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 1.2rem 0;
+  margin-top: 3rem;
+  box-shadow: 0 -2px 12px rgba(44,62,80,0.08);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 800px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .profile-photo {
+    margin-left: 0;
+    margin-top: -50px;
+  }
+  .profile-img {
+    width: 96px;
+    height: 96px;
+  }
+  header h1 {
+    font-size: 2rem;
+  }
+  .glass-bg {
+    padding: 1.1rem 1rem;
+  }
+  .banner-img {
+    height: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 1rem;
+  }
+  .container {
+    padding: 0 0.5rem;
+  }
+  .glass-bg {
+    padding: 0.8rem 0.5rem;
+    margin-bottom: 1.2rem;
+  }
+  .header-flex {
+    gap: 0.5rem;
+  }
+  .banner-img {
+    height: 80px;
+  }
+}
