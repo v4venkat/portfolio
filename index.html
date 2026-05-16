@@ -26,6 +26,7 @@
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#certifications">Certifications</a>
+          <a href="#order-status">Order Status</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -131,6 +132,21 @@
         <li>AWS Certified Cloud Practitioner (CLF-C01) Cert Prep: 3 Core Services</li>
       </ul>
     </section>
+    <section id="order-status" class="container glass-bg">
+      <h2>Order Status <span style="font-size:0.7em;font-weight:400;color:#3aafa9">— Insights Demo</span></h2>
+      <p style="margin-top:0;color:#444;font-size:0.97em">
+        A live demonstration of fetching order status from a data insights pipeline — reflecting real-world integration work across distribution and logistics systems.
+        Enter an Order ID below to retrieve its status, line items, and analytical insight.
+      </p>
+      <p style="font-size:0.88em;color:#666;margin-top:-0.5em">
+        Try: <code>ORD-1001</code>, <code>ORD-1042</code>, <code>ORD-1087</code>, <code>ORD-1099</code>, <code>ORD-1110</code>
+      </p>
+      <form id="os-form" class="os-form">
+        <input id="os-input" type="text" placeholder="Enter Order ID (e.g. ORD-1042)" autocomplete="off" spellcheck="false" />
+        <button type="submit">Fetch Status</button>
+      </form>
+      <div id="os-result"></div>
+    </section>
     <section id="contact" class="container glass-bg">
       <h2>Contact</h2>
       <ul class="contact-list">
@@ -145,5 +161,6 @@
       &copy; 2025 Venkateswarlu Adusumalli. All rights reserved.
     </div>
   </footer>
+  <script src="order-status.js"></script>
 </body>
 </html>
