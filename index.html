@@ -26,6 +26,7 @@
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#certifications">Certifications</a>
+          <a href="#voice">Voice</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -131,6 +132,37 @@
         <li>AWS Certified Cloud Practitioner (CLF-C01) Cert Prep: 3 Core Services</li>
       </ul>
     </section>
+    <!-- Voice Clone Section -->
+    <section id="voice" class="container glass-bg">
+      <h2>&#127908; Hear My Voice</h2>
+      <p style="margin-top:0;color:#444;">Type anything below and hear it spoken in my cloned voice — powered by ElevenLabs AI.</p>
+      <div id="voice-status-banner" style="display:none;margin-bottom:1rem;padding:0.6em 1em;border-radius:8px;font-size:0.95em;"></div>
+      <div style="display:flex;gap:0.7rem;flex-wrap:wrap;margin-bottom:1rem;">
+        <button class="voice-preset" data-text="Hi, I am Venkateswarlu Adusumalli, a Data Analyst and Data Integration Engineer based in St Louis, Missouri.">Intro</button>
+        <button class="voice-preset" data-text="I have expertise in Python, SQL, AWS, WebMethods, and machine learning. I love turning complex data into clear insights.">Skills</button>
+        <button class="voice-preset" data-text="I am currently working at Charter Communications as a Data Analyst. Feel free to reach out to me on LinkedIn or by email.">Contact Me</button>
+      </div>
+      <div style="display:flex;gap:0.7rem;align-items:flex-start;flex-wrap:wrap;">
+        <textarea id="tts-input" rows="3" maxlength="500"
+          placeholder="Type up to 500 characters..."
+          style="flex:1 1 300px;padding:0.7em;border-radius:8px;border:1.5px solid #c9daf8;font-size:1rem;font-family:inherit;resize:vertical;min-width:200px;"></textarea>
+        <div style="display:flex;flex-direction:column;gap:0.5rem;">
+          <button id="tts-speak-btn" onclick="speakText()"
+            style="padding:0.65em 1.4em;background:var(--accent);color:#fff;border:none;border-radius:8px;font-size:1rem;cursor:pointer;white-space:nowrap;">
+            &#9654; Speak
+          </button>
+          <button id="tts-stop-btn" onclick="stopAudio()" disabled
+            style="padding:0.65em 1.4em;background:#e3eaf7;color:var(--primary);border:none;border-radius:8px;font-size:1rem;cursor:pointer;white-space:nowrap;">
+            &#9632; Stop
+          </button>
+        </div>
+      </div>
+      <div style="margin-top:0.6rem;font-size:0.88em;color:#888;">
+        <span id="char-count">0</span>/500 characters
+      </div>
+      <audio id="tts-audio" style="display:none;"></audio>
+    </section>
+
     <section id="contact" class="container glass-bg">
       <h2>Contact</h2>
       <ul class="contact-list">
